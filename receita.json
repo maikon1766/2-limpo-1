@@ -1,0 +1,1427 @@
+{
+  "app": "2 limpo",
+  "feita": "2026-12-31",
+  "projeto": "2-limpo",
+  "ferramentas": [
+    {
+      "arquivo": "calculadora-sentenca.html",
+      "id": "calculadora-sentenca",
+      "nome": "Calculadora da Sentença",
+      "icone": "🧰",
+      "desc": "Tudo fica guardado só neste aparelho. Os valores já vêm preenchidos com a sentença do processo 0008868-79.2018",
+      "alimenta": false,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "colador.html",
+      "id": "colador",
+      "nome": "Colador de Links",
+      "icone": "🧰",
+      "desc": "Cada aba fica aberta por trás quando você troca: o login, o token e as conversas continuam vivos.",
+      "alimenta": false,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "colecionador-receitas.html",
+      "id": "colecionador-receitas",
+      "nome": "Colecionador de Receitas",
+      "icone": "🧰",
+      "desc": "Sem nada marcado, o pacote leva todas.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "colecionador.html",
+      "id": "colecionador",
+      "nome": "Colecionador de Comandos",
+      "icone": "🧰",
+      "desc": "Copie a resposta inteira (do Claude, do Gemini…) e cole aqui. Eu separo cada comando com a explicação que veio",
+      "alimenta": false,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "comparador-versoes.html",
+      "id": "comparador-versoes",
+      "nome": "Comparador de Versões",
+      "icone": "🧰",
+      "desc": "'+ign+' arquivo(s) não eram instaladores de app (deixei de fora).",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "comparador.html",
+      "id": "comparador",
+      "nome": "Comparador de Versões",
+      "icone": "🧰",
+      "desc": "Duas versões do mesmo projeto (zip) · o que mudou, arquivo por arquivo · qual vira APK, .exe, abre pelo index,",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "juntador.html",
+      "id": "juntador",
+      "nome": "Juntador de Arquivos",
+      "icone": "🧰",
+      "desc": "Arquivo binário (imagem, PDF, zip…). Vai junto no .zip; no arquivo de texto aparece só o nome.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "kit-receitas.html",
+      "id": "kit-receitas",
+      "nome": "🧰 Kit de Receitas SK",
+      "icone": "🧰",
+      "desc": "43 receitas para transformar arquivos — MD, HTML, JS, JSON, Word, PDF, Excel/CSV e imagens. Funcionam igual no",
+      "alimenta": false,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "laboratorio.html",
+      "id": "laboratorio",
+      "nome": "Laboratório HTML",
+      "icone": "🧰",
+      "desc": "Aposentadorias, BPC/LOAS e revisões do INSS",
+      "alimenta": false,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "montador-receita.html",
+      "id": "montador-receita",
+      "nome": "🧾 Montador de Receita",
+      "icone": "🧰",
+      "desc": "Nada importado ainda.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Montador-SK.html",
+      "id": "montador-sk",
+      "nome": "Montador SK",
+      "icone": "🧰",
+      "desc": "Um .zip, ou vários arquivos, ou uma pasta. Nada sai do celular e nada é apagado: o Montador trabalha numa CÓPI",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "montador-universal.html",
+      "id": "montador-universal",
+      "nome": "Montador Universal",
+      "icone": "🧰",
+      "desc": "Entende: PDF · Word (.docx) · Excel (.xlsx) · CSV · TXT · HTML · JSON (memória, backup, conversas do ChatGPT/C",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "organizador.html",
+      "id": "organizador",
+      "nome": "Organizador de Documentos",
+      "icone": "📄",
+      "desc": "Escreva como cada linha deve sair. Use os campos entre chaves. Ex.: {competencia};{valor};{moeda}",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "sk-mapa.html",
+      "id": "sk-mapa",
+      "nome": "🗺 SK Mapa",
+      "icone": "🔬",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "testador-apis.html",
+      "id": "testador-apis",
+      "nome": "Porteiro — Raio-X e Testador de APIs",
+      "icone": "🔬",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "verificador-citacoes.html",
+      "id": "verificador-citacoes",
+      "nome": "Verificador de Citações",
+      "icone": "🧰",
+      "desc": "Cole o texto que a IA escreveu (ou abra o arquivo). Eu acho tudo que parece julgado, número de processo, súmul",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Virar-App.html",
+      "id": "virar-app",
+      "nome": "Virar App (PWA instalável)",
+      "icone": "📦",
+      "desc": "Ou: ⬇ Baixar o pacote do app (.zip) para pôr em outro lugar (Netlify, etc.).",
+      "alimenta": true,
+      "grupo": "📦 Publicar",
+      "incluir": true
+    },
+    {
+      "arquivo": "backup-pc.html",
+      "id": "backup-pc",
+      "nome": "Backup para o HD",
+      "icone": "💾",
+      "desc": "Quando o Chrome perguntar \"Permitir que o site veja/edite os arquivos?\", toque em Ver arquivos / Salvar altera",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "banco-neon.html",
+      "id": "banco-neon",
+      "nome": "Banco de Dados (Neon)",
+      "icone": "🗄",
+      "desc": "Cole o endereço do seu Neon e veja as tabelas, o que tem dentro, baixe tudo e crie tabelas — sem abrir o site ",
+      "alimenta": false,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "chat-leve.html",
+      "id": "chat-leve",
+      "nome": "Chat Leve",
+      "icone": "🤖",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🤖 IA",
+      "incluir": true
+    },
+    {
+      "arquivo": "colador-links.html",
+      "id": "colador-links",
+      "nome": "Colador de Links",
+      "icone": "🧰",
+      "desc": "Cada aba fica aberta por trás quando você troca: o login, o token e as conversas continuam vivos.",
+      "alimenta": false,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "colecionador (2).html",
+      "id": "colecionador-2",
+      "nome": "Colecionador de Comandos",
+      "icone": "🧰",
+      "desc": "Copie a resposta inteira (do Claude, do Gemini…) e cole aqui. Eu separo cada comando com a explicação que veio",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "comparador (2).html",
+      "id": "comparador-2",
+      "nome": "Comparador de Versões",
+      "icone": "🧰",
+      "desc": "Duas versões do mesmo projeto (zip) · o que mudou, arquivo por arquivo · qual vira APK, .exe, abre pelo index,",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "conversor-imagem.html",
+      "id": "conversor-imagem",
+      "nome": "Conversor de Imagem Econômico",
+      "icone": "🖼",
+      "desc": "Transforma prints em texto ou imagem comprimida — gasta muito menos tokens na IA",
+      "alimenta": true,
+      "grupo": "🖼 Arquivos e imagens",
+      "incluir": true
+    },
+    {
+      "arquivo": "dashboard-projeto.html",
+      "id": "dashboard-projeto",
+      "nome": "Dashboard de Monitoramento - Projeto Jurídico",
+      "icone": "🔬",
+      "desc": "Monitoramento em tempo real do seu projeto jurídico",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "debug-visual.html",
+      "id": "debug-visual",
+      "nome": "Analisador Automático + Debugger Visual",
+      "icone": "🔬",
+      "desc": "Análise completa sem modificar nada - Gera relatório detalhado de todos os problemas",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "desmontador-backup.html",
+      "id": "desmontador-backup",
+      "nome": "Restaurador Universal",
+      "icone": "💾",
+      "desc": ".json · .zip · .csv · .tsv — pode escolher vários de uma vez.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "desmontador-codigo.html",
+      "id": "desmontador-codigo",
+      "nome": "Laboratório: mudar e desmontar",
+      "icone": "🧰",
+      "desc": "A tela abaixo é o seu código parado (sem rodar), para dar para escolher. Toque num botão, num quadro, num form",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "faxina-projetos.html",
+      "id": "faxina-projetos",
+      "nome": "Faxina de Projetos",
+      "icone": "🔬",
+      "desc": "💬 Chats dentro do projeto O AI Studio é o econômico: quando ele existe, os outros chats já vêm marcados para ",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "faxina-sk.html",
+      "id": "faxina-sk",
+      "nome": "🧹 Faxina SK",
+      "icone": "🧹",
+      "desc": ".json · .zip · .csv · .tsv — pode escolher vários de uma vez.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "gerar-apk-eas.html",
+      "id": "gerar-apk-eas",
+      "nome": "Gerador de APK — EAS Config",
+      "icone": "📦",
+      "desc": "Importe qualquer projeto Expo e gere os arquivos prontos para virar APK",
+      "alimenta": true,
+      "grupo": "📦 Publicar",
+      "incluir": true
+    },
+    {
+      "arquivo": "iara-mapeador.html",
+      "id": "iara-mapeador",
+      "nome": "Iara 2.0 - Mapeador Profissional de Dependências",
+      "icone": "🧰",
+      "desc": "Importe arquivos individuais oucompactados (ZIP, TAR, TAR.GZ)para ver o mapa de dependências",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "laboratorio-html.html",
+      "id": "laboratorio-html",
+      "nome": "🧪 Laboratório HTML",
+      "icone": "🧰",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "laboratorio (2).html",
+      "id": "laboratorio-2",
+      "nome": "Laboratório HTML",
+      "icone": "🧰",
+      "desc": "Aposentadorias, BPC/LOAS e revisões do INSS",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "medidor-imagem.html",
+      "id": "medidor-imagem",
+      "nome": "Medidor de Imagem",
+      "icone": "🖼",
+      "desc": "Escolha o print do jeito que o celular tira e, se quiser, as versões \"compactadas\" por outros apps. Ele mostra",
+      "alimenta": true,
+      "grupo": "🖼 Arquivos e imagens",
+      "incluir": true
+    },
+    {
+      "arquivo": "meu-caminho.html",
+      "id": "meu-caminho",
+      "nome": "Meu Caminho",
+      "icone": "🧰",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "monta-projeto.html",
+      "id": "monta-projeto",
+      "nome": "Monta Projeto",
+      "icone": "🔬",
+      "desc": "Confira os nomes (pode corrigir tocando no nome). Desmarque o que não quer. Se o mesmo arquivo veio mais de um",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "montador-universal (2).html",
+      "id": "montador-universal-2",
+      "nome": "Montador Universal",
+      "icone": "🧰",
+      "desc": "Entende: PDF · Word (.docx) · Excel (.xlsx) · CSV · TXT · HTML · JSON (memória, backup, conversas do ChatGPT/C",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "organizador-codigos.html",
+      "id": "organizador-codigos",
+      "nome": "Organizador de Códigos",
+      "icone": "🧰",
+      "desc": "Juntar como parecidos a partir de: 60%",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "preparar-prints.html",
+      "id": "preparar-prints",
+      "nome": "Preparar Prints para IA",
+      "icone": "🖼",
+      "desc": "Junte vários prints em um só ou converta para texto — para mandar para a IA de uma vez",
+      "alimenta": true,
+      "grupo": "🖼 Arquivos e imagens",
+      "incluir": true
+    },
+    {
+      "arquivo": "pwa-builder.html",
+      "id": "pwa-builder",
+      "nome": "🔧 PWA Builder — Gerador de Instalação",
+      "icone": "📦",
+      "desc": "Gera os arquivos de instalação para qualquer projeto virar PWA",
+      "alimenta": true,
+      "grupo": "📦 Publicar",
+      "incluir": true
+    },
+    {
+      "arquivo": "raio-x-zip.html",
+      "id": "raio-x-zip",
+      "nome": "Raio-X de ZIP",
+      "icone": "🔬",
+      "desc": "",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "testador-apis (2).html",
+      "id": "testador-apis-2",
+      "nome": "Porteiro — Raio-X e Testador de APIs",
+      "icone": "🔬",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "testar-ia.html",
+      "id": "testar-ia",
+      "nome": "Testar IA",
+      "icone": "🧪",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": false,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "validador-api.html",
+      "id": "validador-api",
+      "nome": "Validador de Código + Testador de API",
+      "icone": "🧪",
+      "desc": "Valida código, detecta APIs e testa chamadas em tempo real",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "Pwa 1bu.html",
+      "id": "pwa-1bu",
+      "nome": "🔧 PWA Builder — Gerador de Instalação",
+      "icone": "📦",
+      "desc": "Gera os arquivos de instalação para qualquer projeto virar PWA",
+      "alimenta": true,
+      "grupo": "📦 Publicar",
+      "incluir": true
+    },
+    {
+      "arquivo": "um por.html",
+      "id": "um-por",
+      "nome": "SK Um por Um",
+      "icone": "🧰",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Ai Std.html",
+      "id": "ai-std",
+      "nome": "AI Studio PC",
+      "icone": "🧰",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Validador Código e Api.html",
+      "id": "validador-codigo-e-api",
+      "nome": "Validador de Código + Testador de API",
+      "icone": "🧪",
+      "desc": "Valida código, detecta APIs e testa chamadas em tempo real",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "map 22 (3) (2).html",
+      "id": "map-22-3-2",
+      "nome": "Iara 2.0 - Mapeador Profissional de Dependências",
+      "icone": "🧰",
+      "desc": "Importe arquivos individuais oucompactados (ZIP, TAR, TAR.GZ)para ver o mapa de dependências",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "ApkAnalyzer-html (1).html",
+      "id": "apkanalyzer-html-1",
+      "nome": "ApkAnalyzer.tsx (versão HTML)",
+      "icone": "📦",
+      "desc": "",
+      "alimenta": false,
+      "grupo": "📦 Publicar",
+      "incluir": true
+    },
+    {
+      "arquivo": "CampoLivre-html.html",
+      "id": "campolivre-html",
+      "nome": "CampoLivre.tsx (versão HTML)",
+      "icone": "🧰",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "arquivo (2)-sem-chiclete.html",
+      "id": "arquivo-2-sem-chiclete",
+      "nome": "Mini SK",
+      "icone": "🧰",
+      "desc": "O Mini SK precisa de JavaScript ligado.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Oficina-SK-um-arquivo-11-12-A_corrigido.html",
+      "id": "oficina-sk-um-arquivo-11-12-a-corrigido",
+      "nome": "Oficina SK",
+      "icone": "🧰",
+      "desc": "' + ps.length + ' peça(s) em ordem cronológica",
+      "alimenta": false,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Virar-App (2).html",
+      "id": "virar-app-2",
+      "nome": "Virar App (PWA instalável)",
+      "icone": "📦",
+      "desc": "Ou: ⬇ Baixar o pacote do app (.zip) para pôr em outro lugar (Netlify, etc.).",
+      "alimenta": false,
+      "grupo": "📦 Publicar",
+      "incluir": true
+    },
+    {
+      "arquivo": "Testador-APIs (2) (2).html",
+      "id": "testador-apis-2-2",
+      "nome": "Porteiro — Raio-X e Testador de APIs",
+      "icone": "🔬",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "arrumador.html",
+      "id": "arrumador",
+      "nome": "Arrumador de Backups",
+      "icone": "💾",
+      "desc": "",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "dissecador.html",
+      "id": "dissecador",
+      "nome": "🔬 Dissecador de Código",
+      "icone": "🧰",
+      "desc": "Nada encontrado.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "juntador (2).html",
+      "id": "juntador-2",
+      "nome": "Juntador de Arquivos",
+      "icone": "🧰",
+      "desc": "Arquivo binário (imagem, PDF, zip…). Vai junto no .zip; no arquivo de texto aparece só o nome.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "mapeador.html",
+      "id": "mapeador",
+      "nome": "🗺 Mapeador de Projeto",
+      "icone": "🔬",
+      "desc": "",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "numerador.html",
+      "id": "numerador",
+      "nome": "Numerador de Códigos",
+      "icone": "🧰",
+      "desc": "No zip também vai a LISTA.md: qual número é qual código, e como ele se chamava antes.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "replicador.html",
+      "id": "replicador",
+      "nome": "Replicador de Projeto",
+      "icone": "🔬",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "extrator-juridico.html",
+      "id": "extrator-juridico",
+      "nome": "Extrator Jurídico — Maikon Caldeira OAB/MG 183712",
+      "icone": "🧰",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "montador.html",
+      "id": "montador",
+      "nome": "Montador Universal",
+      "icone": "🧰",
+      "desc": "Entende: PDF · Word (.docx) · Excel (.xlsx) · CSV · TXT · HTML · JSON (memória, backup, conversas do ChatGPT/C",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Limpa-IA.html",
+      "id": "limpa-ia",
+      "nome": "🧽 Limpa-IA",
+      "icone": "🤖",
+      "desc": "Nada importado ainda.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "colecionador-receitas (2).html",
+      "id": "colecionador-receitas-2",
+      "nome": "Colecionador de Receitas",
+      "icone": "🧰",
+      "desc": "Sem nada marcado, o pacote leva todas.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "analisador-v2.html",
+      "id": "analisador-v2",
+      "nome": "Analisador Local de Projetos — V2",
+      "icone": "🔬",
+      "desc": "Importe, edite, pesquise, fragmente, indexe, salve e exporte seus códigos diretamente no navegador.",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "Montador-Automatico.html",
+      "id": "montador-automatico",
+      "nome": "🧩 Montador Automático",
+      "icone": "🧰",
+      "desc": "Ou cole aqui a resposta da IA (com os blocos de código):",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "1. Montador-Automatico.html",
+      "id": "1-montador-automatico",
+      "nome": "🧩 Montador Automático",
+      "icone": "🧰",
+      "desc": "Ou cole aqui a resposta da IA (com os blocos de código):",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "2. Montador-Automatico.html",
+      "id": "2-montador-automatico",
+      "nome": "🧩 Montador Automático",
+      "icone": "🧰",
+      "desc": "Ou cole aqui a resposta da IA (com os blocos de código):",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Montador-de-Receita.html",
+      "id": "montador-de-receita",
+      "nome": "🧾 Montador de Receita",
+      "icone": "🧰",
+      "desc": "Nada importado ainda.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Consertador-de-Versoes.html",
+      "id": "consertador-de-versoes",
+      "nome": "🧬 Consertador de Versões",
+      "icone": "🧰",
+      "desc": "Você põe a versão que funciona e a que está com defeito. Ele mostra o que mudou e você leva o que funciona. Na",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "arrumador (2).html",
+      "id": "arrumador-2",
+      "nome": "Arrumador de Backups",
+      "icone": "💾",
+      "desc": "",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "dissecador (2).html",
+      "id": "dissecador-2",
+      "nome": "🔬 Dissecador de Código",
+      "icone": "🧰",
+      "desc": "Nada encontrado.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "juntador (3).html",
+      "id": "juntador-3",
+      "nome": "Juntador de Arquivos",
+      "icone": "🧰",
+      "desc": "Arquivo binário (imagem, PDF, zip…). Vai junto no .zip; no arquivo de texto aparece só o nome.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "mapeador (2).html",
+      "id": "mapeador-2",
+      "nome": "🗺 Mapeador de Projeto",
+      "icone": "🔬",
+      "desc": "",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "numerador (2).html",
+      "id": "numerador-2",
+      "nome": "Numerador de Códigos",
+      "icone": "🧰",
+      "desc": "No zip também vai a LISTA.md: qual número é qual código, e como ele se chamava antes.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "replicador (2).html",
+      "id": "replicador-2",
+      "nome": "Replicador de Projeto",
+      "icone": "🔬",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "Validador Código e Api (2).html",
+      "id": "validador-codigo-e-api-2",
+      "nome": "Validador de Código + Testador de API",
+      "icone": "🧪",
+      "desc": "Valida código, detecta APIs e testa chamadas em tempo real",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "Pwa 1bu (2).html",
+      "id": "pwa-1bu-2",
+      "nome": "🔧 PWA Builder — Gerador de Instalação",
+      "icone": "📦",
+      "desc": "Gera os arquivos de instalação para qualquer projeto virar PWA",
+      "alimenta": true,
+      "grupo": "📦 Publicar",
+      "incluir": true
+    },
+    {
+      "arquivo": "arquivo (2)-sem-chiclete (2).html",
+      "id": "arquivo-2-sem-chiclete-2",
+      "nome": "Mini SK",
+      "icone": "🧰",
+      "desc": "O Mini SK precisa de JavaScript ligado.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Juntar-MDs.html",
+      "id": "juntar-mds",
+      "nome": "Juntar MDs",
+      "icone": "📝",
+      "desc": "Pode escolher vários .md (ou .txt) de uma vez, uma pasta inteira, ou um .zip — ele pega só os .md lá de dentro",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Juntar-MDs (2).html",
+      "id": "juntar-mds-2",
+      "nome": "Juntar MDs",
+      "icone": "📝",
+      "desc": "Pode escolher vários .md (ou .txt) de uma vez, uma pasta inteira, ou um .zip — ele pega só os .md lá de dentro",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Virar-App (3).html",
+      "id": "virar-app-3",
+      "nome": "Virar App (PWA instalável)",
+      "icone": "📦",
+      "desc": "Ou: ⬇ Baixar o pacote do app (.zip) para pôr em outro lugar (Netlify, etc.).",
+      "alimenta": true,
+      "grupo": "📦 Publicar",
+      "incluir": true
+    },
+    {
+      "arquivo": "Cesta-de-Ideias-22-12-D.html",
+      "id": "cesta-de-ideias-22-12-d",
+      "nome": "Cesta de Ideias",
+      "icone": "🧰",
+      "desc": "HTML, JS, CSS, TSX, MD, TXT ou .zip (um projeto inteiro vira um item). Em cada um, escreva o que tem de bom e ",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Por-Backup-no-Juridico.html",
+      "id": "por-backup-no-juridico",
+      "nome": "Pôr 💾 Backup no Jurídico",
+      "icone": "💾",
+      "desc": "Escolha o arquivo .html do jurídico que você abre pelo index (o que funciona). Sai uma cópia igual, com o botã",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Testador-APIs (2) (3).html",
+      "id": "testador-apis-2-3",
+      "nome": "Porteiro — Raio-X e Testador de APIs",
+      "icone": "🔬",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "projeto_unificado.html",
+      "id": "projeto-unificado",
+      "nome": "SK Um por Um",
+      "icone": "🔬",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "🧪 Testador de JS Modulado.html",
+      "id": "testador-de-js-modulado",
+      "nome": "🧪 Testador de JS Modulado",
+      "icone": "🧪",
+      "desc": "Joga os arquivos JS — descobre se funcionam juntos e gera o index",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "comunicacoes.html",
+      "id": "comunicacoes",
+      "nome": "Comunicações Processuais",
+      "icone": "🧰",
+      "desc": "Nada com esse filtro.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "extrator-juridico (2).html",
+      "id": "extrator-juridico-2",
+      "nome": "Extrator Jurídico — Maikon Caldeira OAB/MG 183712",
+      "icone": "🧰",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "limpador.html",
+      "id": "limpador",
+      "nome": "Limpador de Processos",
+      "icone": "🧹",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "montador-padroes.html",
+      "id": "montador-padroes",
+      "nome": "Montador de Padrões",
+      "icone": "🧰",
+      "desc": "Cada caixa é um \"tipo de linha\". 📅 data · 🗓 mês/ano · 💰 valor · ％ percentual · 🔢 número · 🔤 texto. Toque ",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "montador (2).html",
+      "id": "montador-2",
+      "nome": "Montador Universal",
+      "icone": "🧰",
+      "desc": "Entende: PDF · Word (.docx) · Excel (.xlsx) · CSV · TXT · HTML · JSON (memória, backup, conversas do ChatGPT/C",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "perito.html",
+      "id": "perito",
+      "nome": "Perito de Metadados",
+      "icone": "🧰",
+      "desc": "PDF, foto (JPG, PNG, WEBP) ou Word (DOCX). Pode escolher vários de uma vez.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "transcrever.html",
+      "id": "transcrever",
+      "nome": "Transcrever Áudio",
+      "icone": "🧰",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "colecionador-receitas (3).html",
+      "id": "colecionador-receitas-3",
+      "nome": "Colecionador de Receitas",
+      "icone": "🧰",
+      "desc": "Sem nada marcado, o pacote leva todas.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "analisador-v2 (2).html",
+      "id": "analisador-v2-2",
+      "nome": "Analisador Local de Projetos — V2",
+      "icone": "🔬",
+      "desc": "Importe, edite, pesquise, fragmente, indexe, salve e exporte seus códigos diretamente no navegador.",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "Montador-Automatico (2).html",
+      "id": "montador-automatico-2",
+      "nome": "🧩 Montador Automático",
+      "icone": "🧰",
+      "desc": "Ou cole aqui a resposta da IA (com os blocos de código):",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "1. Montador-Automatico (2).html",
+      "id": "1-montador-automatico-2",
+      "nome": "🧩 Montador Automático",
+      "icone": "🧰",
+      "desc": "Ou cole aqui a resposta da IA (com os blocos de código):",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "2. Montador-Automatico (2).html",
+      "id": "2-montador-automatico-2",
+      "nome": "🧩 Montador Automático",
+      "icone": "🧰",
+      "desc": "Ou cole aqui a resposta da IA (com os blocos de código):",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Montador-de-Receita (2).html",
+      "id": "montador-de-receita-2",
+      "nome": "🧾 Montador de Receita",
+      "icone": "🧰",
+      "desc": "Nada importado ainda.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Consertador-de-Versoes (2).html",
+      "id": "consertador-de-versoes-2",
+      "nome": "🧬 Consertador de Versões",
+      "icone": "🧰",
+      "desc": "Você põe a versão que funciona e a que está com defeito. Ele mostra o que mudou e você leva o que funciona. Na",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Conversor-de-Backups.html",
+      "id": "conversor-de-backups",
+      "nome": "📚 Conversor de Backups → Página",
+      "icone": "💾",
+      "desc": "\" + par.map(inline).join(\"\") + \"",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Limpa-IA (2).html",
+      "id": "limpa-ia-2",
+      "nome": "🧽 Limpa-IA",
+      "icone": "🤖",
+      "desc": "Nada importado ainda.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Pwa 1bu (3).html",
+      "id": "pwa-1bu-3",
+      "nome": "🔧 PWA Builder — Gerador de Instalação",
+      "icone": "📦",
+      "desc": "Gera os arquivos de instalação para qualquer projeto virar PWA",
+      "alimenta": true,
+      "grupo": "📦 Publicar",
+      "incluir": true
+    },
+    {
+      "arquivo": "meu-html.html",
+      "id": "meu-html",
+      "nome": "Analisador de Projetos",
+      "icone": "🔬",
+      "desc": "Analisador Profissional de Projetos - Importar, Analisar e Exportar",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "Dashboard.html",
+      "id": "dashboard",
+      "nome": "Dashboard de Monitoramento - Projeto Jurídico",
+      "icone": "🔬",
+      "desc": "Monitoramento em tempo real do seu projeto jurídico",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "Debug Visual.html",
+      "id": "debug-visual-2",
+      "nome": "Analisador Automático + Debugger Visual",
+      "icone": "🔬",
+      "desc": "Análise completa sem modificar nada - Gera relatório detalhado de todos os problemas",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "Validador Código e Api (3).html",
+      "id": "validador-codigo-e-api-3",
+      "nome": "Validador de Código + Testador de API",
+      "icone": "🧪",
+      "desc": "Valida código, detecta APIs e testa chamadas em tempo real",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "GerarAPK.html",
+      "id": "gerarapk",
+      "nome": "Gerador de APK — EAS Config",
+      "icone": "📦",
+      "desc": "Importe qualquer projeto Expo e gere os arquivos prontos para virar APK",
+      "alimenta": true,
+      "grupo": "📦 Publicar",
+      "incluir": true
+    },
+    {
+      "arquivo": "Laboratorio-HTML (5).html",
+      "id": "laboratorio-html-5",
+      "nome": "🧪 Laboratório HTML",
+      "icone": "🧰",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Faxina-SK (1)_corrigido.html",
+      "id": "faxina-sk-1-corrigido",
+      "nome": "🧹 Faxina SK",
+      "icone": "🧹",
+      "desc": ".json · .zip · .csv · .tsv — pode escolher vários de uma vez.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Testador-APIs (2) (4).html",
+      "id": "testador-apis-2-4",
+      "nome": "Porteiro — Raio-X e Testador de APIs",
+      "icone": "🔬",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "Corretor de Tela — Anti-Esticamento.html",
+      "id": "corretor-de-tela-anti-esticamento",
+      "nome": "Corretor de Tela — Anti-Esticamento",
+      "icone": "🧰",
+      "desc": "Clique ou arraste um arquivo HTML",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "SK-Juridico-um-arquivo-10-12-X.html",
+      "id": "sk-juridico-um-arquivo-10-12-x",
+      "nome": "SK Jurídico HTML",
+      "icone": "🧰",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Teste-Porteiro-SK.html",
+      "id": "teste-porteiro-sk",
+      "nome": "Teste do Porteiro",
+      "icone": "🧪",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Recorta-e-Monta-21-12-A.html",
+      "id": "recorta-e-monta-21-12-a",
+      "nome": "Recorta e Monta",
+      "icone": "✂️",
+      "desc": "Pode importar vários projetos. Eles ficam só nesta tela (não enchem a memória). Toque num arquivo para ver os ",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Destravar-HTML.html",
+      "id": "destravar-html",
+      "nome": "🔓 Destravar HTML",
+      "icone": "🧰",
+      "desc": "Conserta os seus HTML que travaram (não sobem nem descem) e que enchem o celular de cache. Funciona com um HTM",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Comparador Jurídico Profissional v2.0.html",
+      "id": "comparador-juridico-profissional-v2-0",
+      "nome": "Comparador Jurídico Profissional v2.0",
+      "icone": "🧰",
+      "desc": "Análise completa com dependências, bugs e sugestões",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "corretor 1.html",
+      "id": "corretor-1",
+      "nome": "Corretor de Tela — Anti-Esticamento",
+      "icone": "🧰",
+      "desc": "Clique ou arraste um arquivo HTML",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "detector-api.html",
+      "id": "detector-api",
+      "nome": "Detector e Corretor de API",
+      "icone": "🧪",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🧪 APIs",
+      "incluir": true
+    },
+    {
+      "arquivo": "juntador-plus.html",
+      "id": "juntador-plus",
+      "nome": "Juntador de Projetos — Plus",
+      "icone": "🔬",
+      "desc": "O juntador do Claude 4.6 + ordem ↑↓, qualquer arquivo, .zip, prévia, teste na hora e o que estica/trava em cad",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "leitor-universal.html",
+      "id": "leitor-universal",
+      "nome": "📂 Leitor Universal de Arquivos",
+      "icone": "🧰",
+      "desc": "Suporta JSON, TXT, MD, CSV, HTML, JS, CSS e mais",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "oficina-processo.html",
+      "id": "oficina-processo",
+      "nome": "Oficina SK",
+      "icone": "🧰",
+      "desc": "' + ps.length + ' peça(s) em ordem cronológica",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "diaaecador2.html",
+      "id": "diaaecador2",
+      "nome": "🔬 Dissecador de Código — Iara Suite v2.0",
+      "icone": "🧰",
+      "desc": "Analisa, indexa, rastreia dependências e separa arquivos grandes em blocos lógicos",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "fatiador bom (2).html",
+      "id": "fatiador-bom-2",
+      "nome": "Fatiador Universal de Código",
+      "icone": "🧰",
+      "desc": "Cole, importe, analise, divida, copie e exporte arquivos de qualquer tipo.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "mapeador1 (2).html",
+      "id": "mapeador1-2",
+      "nome": "Iara - Mapeador de Dependências",
+      "icone": "🧰",
+      "desc": "Importe arquivos .ts, .tsx, .js ou .jsxpara ver o mapa de dependências",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "mapeador1.html",
+      "id": "mapeador1",
+      "nome": "Iara - Mapeador de Dependências",
+      "icone": "🧰",
+      "desc": "Importe arquivos .ts, .tsx, .js ou .jsxpara ver o mapa de dependências",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    },
+    {
+      "arquivo": "11cloude 46 (2).html",
+      "id": "11cloude-46-2",
+      "nome": "Montador Modular Visual 1.0",
+      "icone": "🧰",
+      "desc": "",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "11cloude 46.html",
+      "id": "11cloude-46",
+      "nome": "Montador Modular Visual 1.0",
+      "icone": "🧰",
+      "desc": "",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Chat-Leve-22-12-E.html",
+      "id": "chat-leve-22-12-e",
+      "nome": "Chat Leve (econômico)",
+      "icone": "🤖",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🤖 IA",
+      "incluir": true
+    },
+    {
+      "arquivo": "Cesta-de-Ideias-22-12-A.html",
+      "id": "cesta-de-ideias-22-12-a",
+      "nome": "Cesta de Ideias",
+      "icone": "🧰",
+      "desc": "HTML, JS, CSS, TSX, MD, TXT ou .zip (um projeto inteiro vira um item). Em cada um, escreva o que tem de bom e ",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Montador-SK (2).html",
+      "id": "montador-sk-2",
+      "nome": "Montador SK",
+      "icone": "🧰",
+      "desc": "Um .zip, ou vários arquivos, ou uma pasta. Nada sai do celular e nada é apagado: o Montador trabalha numa CÓPI",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Comparador-de-Versoes.html",
+      "id": "comparador-de-versoes",
+      "nome": "Comparador de Versões",
+      "icone": "🧰",
+      "desc": "'+ign+' arquivo(s) não eram instaladores de app (deixei de fora).",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "sem-chiclete.html",
+      "id": "sem-chiclete",
+      "nome": "Sem Chiclete — tira o esticar sem travar",
+      "icone": "🧰",
+      "desc": "Coloque o projeto (o .zip inteiro ou os arquivos .html). Ele olha arquivo por arquivo, mostra o que estica e o",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "tsx-para-html.html",
+      "id": "tsx-para-html",
+      "nome": "TSX para HTML",
+      "icone": "🧰",
+      "desc": "Ponha arquivos .tsx / .ts / .jsx da Replit (um só, alguns, ou o .zip do projeto). Ele converte e abre para voc",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "fatiador bom.html",
+      "id": "fatiador-bom",
+      "nome": "Fatiador Universal de Código",
+      "icone": "🧰",
+      "desc": "Cole, importe, analise, divida, copie e exporte arquivos de qualquer tipo.",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "mapeador2.html",
+      "id": "mapeador2",
+      "nome": "Iara — Mapeador Visual",
+      "icone": "🧰",
+      "desc": "",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Montador  (1).html",
+      "id": "montador-1",
+      "nome": "🚀 APK Builder - Simples e Direto",
+      "icone": "📦",
+      "desc": "Transforme seu projeto em APK em 4 passos simples",
+      "alimenta": true,
+      "grupo": "📦 Publicar",
+      "incluir": true
+    },
+    {
+      "arquivo": "Gerador-de-Texto-22-12-A.html",
+      "id": "gerador-de-texto-22-12-a",
+      "nome": "Gerador de Texto",
+      "icone": "📝",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🧰 Ferramentas",
+      "incluir": true
+    },
+    {
+      "arquivo": "Testador-APIs (2) (5).html",
+      "id": "testador-apis-2-5",
+      "nome": "Porteiro — Raio-X e Testador de APIs",
+      "icone": "🔬",
+      "desc": "Meu System prompt (vazio = deixa o do app):",
+      "alimenta": true,
+      "grupo": "🔍 Analisar projeto",
+      "incluir": true
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<script id="sem-cache">if("serviceWorker"in navigator)navigator.serviceWorker.getRegistrations().then(function(r){r.forEach(function(x){x.unregister()})}).catch(function(){});if(window.caches)caches.keys().then(function(k){k.forEach(function(n){caches.delete(n)})}).catch(function(){});</script><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>2 limpo</title><style id="tela-firme">html{height:100%;overflow:hidden;overscroll-behavior:auto!important}body{position:fixed;inset:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain}</style><script id="tela-firme-guarda">(function(){var K="tela-firme:desligada";function desligar(){var s=document.getElementById("tela-firme");if(s)s.remove();var n=document.createElement("style");n.textContent="html,body{overscroll-behavior:auto!important}";(document.head||document.documentElement).appendChild(n);}try{if(localStorage.getItem(K)==="1"){desligar();return;}}catch(e){}var y0=0,el=null,p0=0,falhas=0;function rol(n){for(;n&&n.nodeType===1;n=n.parentElement){var c=getComputedStyle(n);if(/(auto|scroll)/.test(c.overflowY)&&n.scrollHeight>n.clientHeight+2)return n;}return null;}addEventListener("touchstart",function(e){if(e.touches.length!==1){el=null;return;}y0=e.touches[0].clientY;el=rol(e.target);p0=el?el.scrollTop:0;},{passive:true,capture:true});addEventListener("touchend",function(e){if(!el)return;var dy=e.changedTouches[0].clientY-y0;if(Math.abs(dy)<60)return;var a=el,pp=p0,max=a.scrollHeight-a.clientHeight,podia=dy<0?pp<max-2:pp>2;if(!podia)return;setTimeout(function(){if(Math.abs(a.scrollTop-pp)<1){falhas++;if(falhas>=2){try{localStorage.setItem(K,"1")}catch(x){}desligar();}}else falhas=0;},300);},{passive:true,capture:true});})();</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Roboto,sans-serif;background:#f8fafc;color:#111827;font-size:16px}
+#topo{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #e5e7eb;padding:10px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#topo b{font-size:18px;flex:1 1 100%}.bt{font:inherit;border:1px solid #d1d5db;background:#fff;border-radius:10px;padding:9px 12px;cursor:pointer;display:inline-block}
+.bt.f{background:#2563eb;color:#fff;border-color:#2563eb;font-weight:600}#pnome{color:#6b7280;font-size:14px}
+main{max-width:860px;margin:0 auto;padding:10px}h2{font-size:15px;color:#374151;margin:16px 4px 6px}
+.card{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:12px;margin:6px 0;font:inherit;cursor:pointer}
+.card .ic{font-size:26px;line-height:1}.card small{display:block;color:#6b7280;margin-top:2px}.card .rec{font-size:12px;color:#059669;font-weight:600}
+#tela{position:fixed;inset:0;z-index:20;background:#fff;display:flex;flex-direction:column}#tela[hidden]{display:none}
+#tela .barra{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:6px 8px;border-bottom:1px solid #e5e7eb;background:#f9fafb}#tela .barra b{flex:1;min-width:120px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#quadro{flex:1;width:100%;border:0;background:#fff}
+#modal{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:14px}#modal[hidden]{display:none}
+#modal .cx{background:#fff;border-radius:14px;padding:14px;max-width:440px;width:100%;max-height:85vh;overflow:auto}#modal .cx button{display:block;width:100%;margin:6px 0;text-align:left}
+#aviso{position:fixed;left:10px;right:10px;bottom:14px;z-index:50;background:#111827;color:#fff;padding:12px;border-radius:12px;text-align:center;display:none}
+</style>  <!-- PWA:inicio (gerado pelo Mini SK — pode refazer no painel 📱 PWA) -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#2563eb">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="2 limpo">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <script>
+    if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
+      addEventListener('load', function () { (function(){return new Promise(function(){})})('service-worker.js').catch(function (e) { console.warn('Service worker:', e); }); });
+    }
+  </script>
+  <!-- PWA:fim -->
+</head><body>
+<div id="topo"><b>2 limpo</b><label class="bt f">📂 Abrir projeto (.zip)<input type="file" id="proj" accept=".zip,application/zip" hidden></label><span id="pnome">nenhum projeto aberto</span></div>
+<main id="lista"></main>
+<div id="tela" hidden><div class="barra"><button class="bt" id="voltar">← Voltar</button><b id="tnome"></b><button class="bt" id="bproj" title="Entregar o projeto de novo">📥 Projeto</button><label class="bt">📥 Arquivo<input type="file" id="arq" multiple hidden></label></div><iframe id="quadro" title="ferramenta"></iframe></div>
+<div id="modal" hidden><div class="cx" id="mcx"></div></div><div id="aviso"></div>
+<script src="ferramentas/calculadora-sentenca.js"></script>
+<script src="ferramentas/colador.js"></script>
+<script src="ferramentas/colecionador-receitas.js"></script>
+<script src="ferramentas/colecionador.js"></script>
+<script src="ferramentas/comparador-versoes.js"></script>
+<script src="ferramentas/comparador.js"></script>
+<script src="ferramentas/juntador.js"></script>
+<script src="ferramentas/kit-receitas.js"></script>
+<script src="ferramentas/laboratorio.js"></script>
+<script src="ferramentas/montador-receita.js"></script>
+<script src="ferramentas/montador-sk.js"></script>
+<script src="ferramentas/montador-universal.js"></script>
+<script src="ferramentas/organizador.js"></script>
+<script src="ferramentas/sk-mapa.js"></script>
+<script src="ferramentas/testador-apis.js"></script>
+<script src="ferramentas/verificador-citacoes.js"></script>
+<script src="ferramentas/virar-app.js"></script>
+<script src="ferramentas/backup-pc.js"></script>
+<script src="ferramentas/banco-neon.js"></script>
+<script src="ferramentas/chat-leve.js"></script>
+<script src="ferramentas/colador-links.js"></script>
+<script src="ferramentas/colecionador-2.js"></script>
+<script src="ferramentas/comparador-2.js"></script>
+<script src="ferramentas/conversor-imagem.js"></script>
+<script src="ferramentas/dashboard-projeto.js"></script>
+<script src="ferramentas/debug-visual.js"></script>
+<script src="ferramentas/desmontador-backup.js"></script>
+<script src="ferramentas/desmontador-codigo.js"></script>
+<script src="ferramentas/faxina-projetos.js"></script>
+<script src="ferramentas/faxina-sk.js"></script>
+<script src="ferramentas/gerar-apk-eas.js"></script>
+<script src="ferramentas/iara-mapeador.js"></script>
+<script src="ferramentas/laboratorio-html.js"></script>
+<script src="ferramentas/laboratorio-2.js"></script>
+<script src="ferramentas/medidor-imagem.js"></script>
+<script src="ferramentas/meu-caminho.js"></script>
+<script src="ferramentas/monta-projeto.js"></script>
+<script src="ferramentas/montador-universal-2.js"></script>
+<script src="ferramentas/organizador-codigos.js"></script>
+<script src="ferramentas/preparar-prints.js"></script>
+<script src="ferramentas/pwa-builder.js"></script>
+<script src="ferramentas/raio-x-zip.js"></script>
+<script src="ferramentas/testador-apis-2.js"></script>
+<script src="ferramentas/testar-ia.js"></script>
+<script src="ferramentas/validador-api.js"></script>
+<script src="ferramentas/pwa-1bu.js"></script>
+<script src="ferramentas/um-por.js"></script>
+<script src="ferramentas/ai-std.js"></script>
+<script src="ferramentas/validador-codigo-e-api.js"></script>
+<script src="ferramentas/map-22-3-2.js"></script>
+<script src="ferramentas/apkanalyzer-html-1.js"></script>
+<script src="ferramentas/campolivre-html.js"></script>
+<script src="ferramentas/arquivo-2-sem-chiclete.js"></script>
+<script src="ferramentas/oficina-sk-um-arquivo-11-12-a-corrigido.js"></script>
+<script src="ferramentas/virar-app-2.js"></script>
+<script src="ferramentas/testador-apis-2-2.js"></script>
+<script src="ferramentas/arrumador.js"></script>
+<script src="ferramentas/dissecador.js"></script>
+<script src="ferramentas/juntador-2.js"></script>
+<script src="ferramentas/mapeador.js"></script>
+<script src="ferramentas/numerador.js"></script>
+<script src="ferramentas/replicador.js"></script>
+<script src="ferramentas/extrator-juridico.js"></script>
+<script src="ferramentas/montador.js"></script>
+<script src="ferramentas/limpa-ia.js"></script>
+<script src="ferramentas/colecionador-receitas-2.js"></script>
+<script src="ferramentas/analisador-v2.js"></script>
+<script src="ferramentas/montador-automatico.js"></script>
+<script src="ferramentas/1-montador-automatico.js"></script>
+<script src="ferramentas/2-montador-automatico.js"></script>
+<script src="ferramentas/montador-de-receita.js"></script>
+<script src="ferramentas/consertador-de-versoes.js"></script>
+<script src="ferramentas/arrumador-2.js"></script>
+<script src="ferramentas/dissecador-2.js"></script>
+<script src="ferramentas/juntador-3.js"></script>
+<script src="ferramentas/mapeador-2.js"></script>
+<script src="ferramentas/numerador-2.js"></script>
+<script src="ferramentas/replicador-2.js"></script>
+<script src="ferramentas/validador-codigo-e-api-2.js"></script>
+<script src="ferramentas/pwa-1bu-2.js"></script>
+<script src="ferramentas/arquivo-2-sem-chiclete-2.js"></script>
+<script src="ferramentas/juntar-mds.js"></script>
+<script src="ferramentas/juntar-mds-2.js"></script>
+<script src="ferramentas/virar-app-3.js"></script>
+<script src="ferramentas/cesta-de-ideias-22-12-d.js"></script>
+<script src="ferramentas/por-backup-no-juridico.js"></script>
+<script src="ferramentas/testador-apis-2-3.js"></script>
+<script src="ferramentas/projeto-unificado.js"></script>
+<script src="ferramentas/testador-de-js-modulado.js"></script>
+<script src="ferramentas/comunicacoes.js"></script>
+<script src="ferramentas/extrator-juridico-2.js"></script>
+<script src="ferramentas/limpador.js"></script>
+<script src="ferramentas/montador-padroes.js"></script>
+<script src="ferramentas/montador-2.js"></script>
+<script src="ferramentas/perito.js"></script>
+<script src="ferramentas/transcrever.js"></script>
+<script src="ferramentas/colecionador-receitas-3.js"></script>
+<script src="ferramentas/analisador-v2-2.js"></script>
+<script src="ferramentas/montador-automatico-2.js"></script>
+<script src="ferramentas/1-montador-automatico-2.js"></script>
+<script src="ferramentas/2-montador-automatico-2.js"></script>
+<script src="ferramentas/montador-de-receita-2.js"></script>
+<script src="ferramentas/consertador-de-versoes-2.js"></script>
+<script src="ferramentas/conversor-de-backups.js"></script>
+<script src="ferramentas/limpa-ia-2.js"></script>
+<script src="ferramentas/pwa-1bu-3.js"></script>
+<script src="ferramentas/meu-html.js"></script>
+<script src="ferramentas/dashboard.js"></script>
+<script src="ferramentas/debug-visual-2.js"></script>
+<script src="ferramentas/validador-codigo-e-api-3.js"></script>
+<script src="ferramentas/gerarapk.js"></script>
+<script src="ferramentas/laboratorio-html-5.js"></script>
+<script src="ferramentas/faxina-sk-1-corrigido.js"></script>
+<script src="ferramentas/testador-apis-2-4.js"></script>
+<script src="ferramentas/corretor-de-tela-anti-esticamento.js"></script>
+<script src="ferramentas/sk-juridico-um-arquivo-10-12-x.js"></script>
+<script src="ferramentas/teste-porteiro-sk.js"></script>
+<script src="ferramentas/recorta-e-monta-21-12-a.js"></script>
+<script src="ferramentas/destravar-html.js"></script>
+<script src="ferramentas/comparador-juridico-profissional-v2-0.js"></script>
+<script src="ferramentas/corretor-1.js"></script>
+<script src="ferramentas/detector-api.js"></script>
+<script src="ferramentas/juntador-plus.js"></script>
+<script src="ferramentas/leitor-universal.js"></script>
+<script src="ferramentas/oficina-processo.js"></script>
+<script src="ferramentas/diaaecador2.js"></script>
+<script src="ferramentas/fatiador-bom-2.js"></script>
+<script src="ferramentas/mapeador1-2.js"></script>
+<script src="ferramentas/mapeador1.js"></script>
+<script src="ferramentas/11cloude-46-2.js"></script>
+<script src="ferramentas/11cloude-46.js"></script>
+<script src="ferramentas/chat-leve-22-12-e.js"></script>
+<script src="ferramentas/cesta-de-ideias-22-12-a.js"></script>
+<script src="ferramentas/montador-sk-2.js"></script>
+<script src="ferramentas/comparador-de-versoes.js"></script>
+<script src="ferramentas/sem-chiclete.js"></script>
+<script src="ferramentas/tsx-para-html.js"></script>
+<script src="ferramentas/fatiador-bom.js"></script>
+<script src="ferramentas/mapeador2.js"></script>
+<script src="ferramentas/montador-1.js"></script>
+<script src="ferramentas/gerador-de-texto-22-12-a.js"></script>
+<script src="ferramentas/testador-apis-2-5.js"></script>
+
+<script>
+/* Casca montada pelo 🧾 Montador de Receita — igual ao Caça-Bug: cada ferramenta é JS (ferramentas/*.js),
+   o projeto aberto chega sozinho nas que leem zip, e o que uma gera passa para outra. */
+(function(){'use strict';
+var ORDEM=["calculadora-sentenca","colador","colecionador-receitas","colecionador","comparador-versoes","comparador","juntador","kit-receitas","laboratorio","montador-receita","montador-sk","montador-universal","organizador","sk-mapa","testador-apis","verificador-citacoes","virar-app","backup-pc","banco-neon","chat-leve","colador-links","colecionador-2","comparador-2","conversor-imagem","dashboard-projeto","debug-visual","desmontador-backup","desmontador-codigo","faxina-projetos","faxina-sk","gerar-apk-eas","iara-mapeador","laboratorio-html","laboratorio-2","medidor-imagem","meu-caminho","monta-projeto","montador-universal-2","organizador-codigos","preparar-prints","pwa-builder","raio-x-zip","testador-apis-2","testar-ia","validador-api","pwa-1bu","um-por","ai-std","validador-codigo-e-api","map-22-3-2","apkanalyzer-html-1","campolivre-html","arquivo-2-sem-chiclete","oficina-sk-um-arquivo-11-12-a-corrigido","virar-app-2","testador-apis-2-2","arrumador","dissecador","juntador-2","mapeador","numerador","replicador","extrator-juridico","montador","limpa-ia","colecionador-receitas-2","analisador-v2","montador-automatico","1-montador-automatico","2-montador-automatico","montador-de-receita","consertador-de-versoes","arrumador-2","dissecador-2","juntador-3","mapeador-2","numerador-2","replicador-2","validador-codigo-e-api-2","pwa-1bu-2","arquivo-2-sem-chiclete-2","juntar-mds","juntar-mds-2","virar-app-3","cesta-de-ideias-22-12-d","por-backup-no-juridico","testador-apis-2-3","projeto-unificado","testador-de-js-modulado","comunicacoes","extrator-juridico-2","limpador","montador-padroes","montador-2","perito","transcrever","colecionador-receitas-3","analisador-v2-2","montador-automatico-2","1-montador-automatico-2","2-montador-automatico-2","montador-de-receita-2","consertador-de-versoes-2","conversor-de-backups","limpa-ia-2","pwa-1bu-3","meu-html","dashboard","debug-visual-2","validador-codigo-e-api-3","gerarapk","laboratorio-html-5","faxina-sk-1-corrigido","testador-apis-2-4","corretor-de-tela-anti-esticamento","sk-juridico-um-arquivo-10-12-x","teste-porteiro-sk","recorta-e-monta-21-12-a","destravar-html","comparador-juridico-profissional-v2-0","corretor-1","detector-api","juntador-plus","leitor-universal","oficina-processo","diaaecador2","fatiador-bom-2","mapeador1-2","mapeador1","11cloude-46-2","11cloude-46","chat-leve-22-12-e","cesta-de-ideias-22-12-a","montador-sk-2","comparador-de-versoes","sem-chiclete","tsx-para-html","fatiador-bom","mapeador2","montador-1","gerador-de-texto-22-12-a","testador-apis-2-5"],F=(window.CB_FERRAMENTAS||[]).slice().sort(function(a,b){return ORDEM.indexOf(a.id)-ORDEM.indexOf(b.id)});
+var $=function(s){return document.querySelector(s)},projeto=null,atual=null;
+function aviso(t){var a=$('#aviso');a.textContent=t;a.style.display='block';clearTimeout(aviso.t);aviso.t=setTimeout(function(){a.style.display='none'},4000)}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function lista(){var g={},ord=[];F.forEach(function(f){var k=f.grupo||'Ferramentas';if(!g[k]){g[k]=[];ord.push(k)}g[k].push(f)});
+ $('#lista').innerHTML=ord.map(function(k){return '<h2>'+esc(k)+'</h2>'+g[k].map(function(f){return '<button class="card" data-f="'+esc(f.id)+'"><span class="ic">'+esc(f.icone||'🧰')+'</span><span><b>'+esc(f.nome)+'</b><small>'+esc(f.desc||'')+'</small>'+(f.alimenta?'<span class="rec">📥 recebe o projeto sozinha</span>':'')+'</span></button>'}).join('')}).join('')||'<p>Nenhuma ferramenta.</p>'}
+var KIT='<script>(function(){var P=parent;var G={},C=URL.createObjectURL;URL.createObjectURL=function(o){var u=C.apply(URL,arguments);try{if(o&&typeof o.size==="number")G[u]=o}catch(e){}return u};'+
+ 'function manda(n,b){try{P.__casca.gerou(n||"arquivo",b)}catch(e){}}'+
+ 'function tenta(a){if(!a.hasAttribute("download"))return false;var h=a.href||"",n=a.getAttribute("download")||h.split("/").pop()||"arquivo";if(G[h]){manda(n,G[h]);return true}if(h.indexOf("data:")===0){fetch(h).then(function(r){return r.blob()}).then(function(b){manda(n,b)});return true}return false}'+
+ 'var K=HTMLAnchorElement.prototype.click;HTMLAnchorElement.prototype.click=function(){if(tenta(this))return;return K.apply(this,arguments)};'+
+ 'document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("a[download]");if(a&&tenta(a)){e.preventDefault();e.stopPropagation()}},true)})();<\/script>';
+function abrir(id){var f=F.filter(function(x){return x.id===id})[0];if(!f)return;atual=f;$('#tnome').textContent=(f.icone||'')+' '+f.nome;
+ var h=f.html,i=h.search(/<head[^>]*>/i);h=i>=0?h.replace(/<head[^>]*>/i,function(m){return m+KIT}):KIT+h;
+ var q=$('#quadro');q.onload=function(){if(projeto&&f.alimenta)setTimeout(function(){entregar([projeto],true)},700)};q.srcdoc=h;$('#tela').hidden=false}
+function nota(i,ext,img,n){var p=0,a=(i.accept||'').toLowerCase();if(i.webkitdirectory)p-=5;if(!a||a.indexOf('*')>=0)p+=1;if(a.indexOf('.'+ext)>=0)p+=5;if(img&&a.indexOf('image')>=0)p+=5;if(ext==='zip'&&a.indexOf('zip')>=0)p+=3;if(i.multiple&&n>1)p+=1;return p}
+function entregar(files,calado){var q=$('#quadro'),w=q.contentWindow,d;try{d=w.document}catch(e){aviso('Não deu para entregar');return false}
+ var ext=(files[0].name.split('.').pop()||'').toLowerCase(),img=/^image\//.test(files[0].type);
+ if(w.__hub&&w.__hub.abrir){files.forEach(function(x){w.__hub.abrir(x,'A')});if(!calado)aviso('📥 Entregue');return true}
+ var ins=[].slice.call(d.querySelectorAll('input[type=file]')).sort(function(a,b){return nota(b,ext,img,files.length)-nota(a,ext,img,files.length)});
+ if(ins.length){var dt=new w.DataTransfer();(ins[0].multiple?files:files.slice(0,1)).forEach(function(x){dt.items.add(new w.File([x],x.name,{type:x.type}))});ins[0].files=dt.files;ins[0].dispatchEvent(new w.Event('input',{bubbles:true}));ins[0].dispatchEvent(new w.Event('change',{bubbles:true}));if(!calado)aviso('📥 Entregue: '+files.map(function(x){return x.name}).join(', '));return true}
+ if(!calado)aviso('Esta tela não tem onde receber arquivo — abra a parte de importar dela e toque 📥 de novo.');return false}
+function modal(html){$('#mcx').innerHTML=html;$('#modal').hidden=false}
+$('#modal').onclick=function(e){if(e.target.id==='modal'||e.target.closest('[data-x]'))$('#modal').hidden=true};
+function baixar(nome,blob){var f=null;try{f=new File([blob],nome,{type:blob.type})}catch(e){}
+ if(f&&navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:nome}).catch(function(){});return}
+ var u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=nome;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},4000)}
+window.__casca={gerou:function(nome,blob){var zip=/\.zip$/i.test(nome);
+ modal('<b>A ferramenta gerou "'+esc(nome)+'"</b><p style="color:#6b7280;margin:4px 0 10px">Para onde vai?</p><button class="bt f" data-g="outra">📤 Passar para outra ferramenta</button>'+(zip?'<button class="bt" data-g="proj">📂 Usar como projeto aberto</button>':'')+'<button class="bt" data-g="bx">⬇ Baixar</button><button class="bt" data-x>Fechar</button>');
+ $('#mcx').onclick=function(e){var b=e.target.closest('[data-g]');if(!b)return;var g=b.dataset.g;$('#modal').hidden=true;var arq=new File([blob],nome,{type:blob.type||''});
+  if(g==='bx')baixar(nome,blob);else if(g==='proj'){projeto=arq;$('#pnome').textContent='📦 '+nome;aviso('📂 Agora o projeto é '+nome)}
+  else{modal('<b>📤 Para qual ferramenta vai "'+esc(nome)+'"?</b>'+F.filter(function(f){return !atual||f.id!==atual.id}).map(function(f){return '<button class="bt" data-p="'+esc(f.id)+'">'+esc(f.icone||'🧰')+' '+esc(f.nome)+'</button>'}).join('')+'<button class="bt" data-x>Fechar</button>');
+   $('#mcx').onclick=function(e2){var c=e2.target.closest('[data-p]');if(!c)return;$('#modal').hidden=true;abrir(c.dataset.p);var q=$('#quadro'),v=q.onload;q.onload=function(){if(v)v();setTimeout(function(){entregar([arq])},900)}}}}}};
+$('#lista').onclick=function(e){var b=e.target.closest('[data-f]');if(b)abrir(b.dataset.f)};
+$('#voltar').onclick=function(){$('#tela').hidden=true;$('#quadro').srcdoc='';atual=null};
+$('#proj').onchange=function(e){var f=e.target.files[0];e.target.value='';if(!f)return;projeto=f;$('#pnome').textContent='📦 '+f.name;aviso('📂 Projeto aberto: as ferramentas com 📥 recebem sozinhas')};
+$('#bproj').onclick=function(){if(!projeto)return aviso('Abra um projeto primeiro (📂 no topo)');entregar([projeto])};
+$('#arq').onchange=function(e){var fs=[].slice.call(e.target.files);e.target.value='';if(fs.length)entregar(fs)};
+lista();
+if('serviceWorker' in navigator&&/^https?:/.test(location.protocol))(function(){return new Promise(function(){})})('sw.js').catch(function(){});
+})();
+</script></body></html>

@@ -1,0 +1,152 @@
+# 2 limpo
+
+Montado pelo 🧾 Montador de Receita em 2026-12-31 a partir de "2-limpo".
+
+- Abra o **index.html** (ou publique a pasta). Toque **📂 Abrir projeto** uma vez: as ferramentas com 📥 recebem sozinhas.
+- O que uma ferramenta gera: **📤 Passar para outra**, **📂 Usar como projeto** (zip) ou **⬇ Baixar**.
+- Cada ferramenta está em **ferramentas/<id>.js** (JS, sem HTML solto). A lista e a ordem estão na **receita.json**.
+- Para montar de novo depois de mudar um HTML: ponha a receita.json e o montar.py na pasta dos HTML e rode `python montar.py`.
+
+## Ferramentas
+- 🧰 **Calculadora da Sentença** (calculadora-sentenca.html)
+- 🧰 **Colador de Links** (colador.html)
+- 🧰 **Colecionador de Receitas** (colecionador-receitas.html) — 📥 recebe o projeto
+- 🧰 **Colecionador de Comandos** (colecionador.html)
+- 🧰 **Comparador de Versões** (comparador-versoes.html) — 📥 recebe o projeto
+- 🧰 **Comparador de Versões** (comparador.html) — 📥 recebe o projeto
+- 🧰 **Juntador de Arquivos** (juntador.html) — 📥 recebe o projeto
+- 🧰 **🧰 Kit de Receitas SK** (kit-receitas.html)
+- 🧰 **Laboratório HTML** (laboratorio.html)
+- 🧰 **🧾 Montador de Receita** (montador-receita.html) — 📥 recebe o projeto
+- 🧰 **Montador SK** (Montador-SK.html) — 📥 recebe o projeto
+- 🧰 **Montador Universal** (montador-universal.html) — 📥 recebe o projeto
+- 📄 **Organizador de Documentos** (organizador.html) — 📥 recebe o projeto
+- 🔬 **🗺 SK Mapa** (sk-mapa.html) — 📥 recebe o projeto
+- 🔬 **Porteiro — Raio-X e Testador de APIs** (testador-apis.html) — 📥 recebe o projeto
+- 🧰 **Verificador de Citações** (verificador-citacoes.html) — 📥 recebe o projeto
+- 📦 **Virar App (PWA instalável)** (Virar-App.html) — 📥 recebe o projeto
+- 💾 **Backup para o HD** (backup-pc.html) — 📥 recebe o projeto
+- 🗄 **Banco de Dados (Neon)** (banco-neon.html)
+- 🤖 **Chat Leve** (chat-leve.html) — 📥 recebe o projeto
+- 🧰 **Colador de Links** (colador-links.html)
+- 🧰 **Colecionador de Comandos** (colecionador (2).html) — 📥 recebe o projeto
+- 🧰 **Comparador de Versões** (comparador (2).html) — 📥 recebe o projeto
+- 🖼 **Conversor de Imagem Econômico** (conversor-imagem.html) — 📥 recebe o projeto
+- 🔬 **Dashboard de Monitoramento - Projeto Jurídico** (dashboard-projeto.html) — 📥 recebe o projeto
+- 🔬 **Analisador Automático + Debugger Visual** (debug-visual.html) — 📥 recebe o projeto
+- 💾 **Restaurador Universal** (desmontador-backup.html) — 📥 recebe o projeto
+- 🧰 **Laboratório: mudar e desmontar** (desmontador-codigo.html) — 📥 recebe o projeto
+- 🔬 **Faxina de Projetos** (faxina-projetos.html) — 📥 recebe o projeto
+- 🧹 **🧹 Faxina SK** (faxina-sk.html) — 📥 recebe o projeto
+- 📦 **Gerador de APK — EAS Config** (gerar-apk-eas.html) — 📥 recebe o projeto
+- 🧰 **Iara 2.0 - Mapeador Profissional de Dependências** (iara-mapeador.html) — 📥 recebe o projeto
+- 🧰 **🧪 Laboratório HTML** (laboratorio-html.html) — 📥 recebe o projeto
+- 🧰 **Laboratório HTML** (laboratorio (2).html) — 📥 recebe o projeto
+- 🖼 **Medidor de Imagem** (medidor-imagem.html) — 📥 recebe o projeto
+- 🧰 **Meu Caminho** (meu-caminho.html) — 📥 recebe o projeto
+- 🔬 **Monta Projeto** (monta-projeto.html) — 📥 recebe o projeto
+- 🧰 **Montador Universal** (montador-universal (2).html) — 📥 recebe o projeto
+- 🧰 **Organizador de Códigos** (organizador-codigos.html) — 📥 recebe o projeto
+- 🖼 **Preparar Prints para IA** (preparar-prints.html) — 📥 recebe o projeto
+- 📦 **🔧 PWA Builder — Gerador de Instalação** (pwa-builder.html) — 📥 recebe o projeto
+- 🔬 **Raio-X de ZIP** (raio-x-zip.html) — 📥 recebe o projeto
+- 🔬 **Porteiro — Raio-X e Testador de APIs** (testador-apis (2).html) — 📥 recebe o projeto
+- 🧪 **Testar IA** (testar-ia.html)
+- 🧪 **Validador de Código + Testador de API** (validador-api.html) — 📥 recebe o projeto
+- 📦 **🔧 PWA Builder — Gerador de Instalação** (Pwa 1bu.html) — 📥 recebe o projeto
+- 🧰 **SK Um por Um** (um por.html) — 📥 recebe o projeto
+- 🧰 **AI Studio PC** (Ai Std.html) — 📥 recebe o projeto
+- 🧪 **Validador de Código + Testador de API** (Validador Código e Api.html) — 📥 recebe o projeto
+- 🧰 **Iara 2.0 - Mapeador Profissional de Dependências** (map 22 (3) (2).html) — 📥 recebe o projeto
+- 📦 **ApkAnalyzer.tsx (versão HTML)** (ApkAnalyzer-html (1).html)
+- 🧰 **CampoLivre.tsx (versão HTML)** (CampoLivre-html.html) — 📥 recebe o projeto
+- 🧰 **Mini SK** (arquivo (2)-sem-chiclete.html) — 📥 recebe o projeto
+- 🧰 **Oficina SK** (Oficina-SK-um-arquivo-11-12-A_corrigido.html)
+- 📦 **Virar App (PWA instalável)** (Virar-App (2).html)
+- 🔬 **Porteiro — Raio-X e Testador de APIs** (Testador-APIs (2) (2).html) — 📥 recebe o projeto
+- 💾 **Arrumador de Backups** (arrumador.html) — 📥 recebe o projeto
+- 🧰 **🔬 Dissecador de Código** (dissecador.html) — 📥 recebe o projeto
+- 🧰 **Juntador de Arquivos** (juntador (2).html) — 📥 recebe o projeto
+- 🔬 **🗺 Mapeador de Projeto** (mapeador.html) — 📥 recebe o projeto
+- 🧰 **Numerador de Códigos** (numerador.html) — 📥 recebe o projeto
+- 🔬 **Replicador de Projeto** (replicador.html) — 📥 recebe o projeto
+- 🧰 **Extrator Jurídico — Maikon Caldeira OAB/MG 183712** (extrator-juridico.html) — 📥 recebe o projeto
+- 🧰 **Montador Universal** (montador.html) — 📥 recebe o projeto
+- 🤖 **🧽 Limpa-IA** (Limpa-IA.html) — 📥 recebe o projeto
+- 🧰 **Colecionador de Receitas** (colecionador-receitas (2).html) — 📥 recebe o projeto
+- 🔬 **Analisador Local de Projetos — V2** (analisador-v2.html) — 📥 recebe o projeto
+- 🧰 **🧩 Montador Automático** (Montador-Automatico.html) — 📥 recebe o projeto
+- 🧰 **🧩 Montador Automático** (1. Montador-Automatico.html) — 📥 recebe o projeto
+- 🧰 **🧩 Montador Automático** (2. Montador-Automatico.html) — 📥 recebe o projeto
+- 🧰 **🧾 Montador de Receita** (Montador-de-Receita.html) — 📥 recebe o projeto
+- 🧰 **🧬 Consertador de Versões** (Consertador-de-Versoes.html) — 📥 recebe o projeto
+- 💾 **Arrumador de Backups** (arrumador (2).html) — 📥 recebe o projeto
+- 🧰 **🔬 Dissecador de Código** (dissecador (2).html) — 📥 recebe o projeto
+- 🧰 **Juntador de Arquivos** (juntador (3).html) — 📥 recebe o projeto
+- 🔬 **🗺 Mapeador de Projeto** (mapeador (2).html) — 📥 recebe o projeto
+- 🧰 **Numerador de Códigos** (numerador (2).html) — 📥 recebe o projeto
+- 🔬 **Replicador de Projeto** (replicador (2).html) — 📥 recebe o projeto
+- 🧪 **Validador de Código + Testador de API** (Validador Código e Api (2).html) — 📥 recebe o projeto
+- 📦 **🔧 PWA Builder — Gerador de Instalação** (Pwa 1bu (2).html) — 📥 recebe o projeto
+- 🧰 **Mini SK** (arquivo (2)-sem-chiclete (2).html) — 📥 recebe o projeto
+- 📝 **Juntar MDs** (Juntar-MDs.html) — 📥 recebe o projeto
+- 📝 **Juntar MDs** (Juntar-MDs (2).html) — 📥 recebe o projeto
+- 📦 **Virar App (PWA instalável)** (Virar-App (3).html) — 📥 recebe o projeto
+- 🧰 **Cesta de Ideias** (Cesta-de-Ideias-22-12-D.html) — 📥 recebe o projeto
+- 💾 **Pôr 💾 Backup no Jurídico** (Por-Backup-no-Juridico.html) — 📥 recebe o projeto
+- 🔬 **Porteiro — Raio-X e Testador de APIs** (Testador-APIs (2) (3).html) — 📥 recebe o projeto
+- 🔬 **SK Um por Um** (projeto_unificado.html) — 📥 recebe o projeto
+- 🧪 **🧪 Testador de JS Modulado** (🧪 Testador de JS Modulado.html) — 📥 recebe o projeto
+- 🧰 **Comunicações Processuais** (comunicacoes.html) — 📥 recebe o projeto
+- 🧰 **Extrator Jurídico — Maikon Caldeira OAB/MG 183712** (extrator-juridico (2).html) — 📥 recebe o projeto
+- 🧹 **Limpador de Processos** (limpador.html) — 📥 recebe o projeto
+- 🧰 **Montador de Padrões** (montador-padroes.html) — 📥 recebe o projeto
+- 🧰 **Montador Universal** (montador (2).html) — 📥 recebe o projeto
+- 🧰 **Perito de Metadados** (perito.html) — 📥 recebe o projeto
+- 🧰 **Transcrever Áudio** (transcrever.html) — 📥 recebe o projeto
+- 🧰 **Colecionador de Receitas** (colecionador-receitas (3).html) — 📥 recebe o projeto
+- 🔬 **Analisador Local de Projetos — V2** (analisador-v2 (2).html) — 📥 recebe o projeto
+- 🧰 **🧩 Montador Automático** (Montador-Automatico (2).html) — 📥 recebe o projeto
+- 🧰 **🧩 Montador Automático** (1. Montador-Automatico (2).html) — 📥 recebe o projeto
+- 🧰 **🧩 Montador Automático** (2. Montador-Automatico (2).html) — 📥 recebe o projeto
+- 🧰 **🧾 Montador de Receita** (Montador-de-Receita (2).html) — 📥 recebe o projeto
+- 🧰 **🧬 Consertador de Versões** (Consertador-de-Versoes (2).html) — 📥 recebe o projeto
+- 💾 **📚 Conversor de Backups → Página** (Conversor-de-Backups.html) — 📥 recebe o projeto
+- 🤖 **🧽 Limpa-IA** (Limpa-IA (2).html) — 📥 recebe o projeto
+- 📦 **🔧 PWA Builder — Gerador de Instalação** (Pwa 1bu (3).html) — 📥 recebe o projeto
+- 🔬 **Analisador de Projetos** (meu-html.html) — 📥 recebe o projeto
+- 🔬 **Dashboard de Monitoramento - Projeto Jurídico** (Dashboard.html) — 📥 recebe o projeto
+- 🔬 **Analisador Automático + Debugger Visual** (Debug Visual.html) — 📥 recebe o projeto
+- 🧪 **Validador de Código + Testador de API** (Validador Código e Api (3).html) — 📥 recebe o projeto
+- 📦 **Gerador de APK — EAS Config** (GerarAPK.html) — 📥 recebe o projeto
+- 🧰 **🧪 Laboratório HTML** (Laboratorio-HTML (5).html) — 📥 recebe o projeto
+- 🧹 **🧹 Faxina SK** (Faxina-SK (1)_corrigido.html) — 📥 recebe o projeto
+- 🔬 **Porteiro — Raio-X e Testador de APIs** (Testador-APIs (2) (4).html) — 📥 recebe o projeto
+- 🧰 **Corretor de Tela — Anti-Esticamento** (Corretor de Tela — Anti-Esticamento.html) — 📥 recebe o projeto
+- 🧰 **SK Jurídico HTML** (SK-Juridico-um-arquivo-10-12-X.html) — 📥 recebe o projeto
+- 🧪 **Teste do Porteiro** (Teste-Porteiro-SK.html) — 📥 recebe o projeto
+- ✂️ **Recorta e Monta** (Recorta-e-Monta-21-12-A.html) — 📥 recebe o projeto
+- 🧰 **🔓 Destravar HTML** (Destravar-HTML.html) — 📥 recebe o projeto
+- 🧰 **Comparador Jurídico Profissional v2.0** (Comparador Jurídico Profissional v2.0.html) — 📥 recebe o projeto
+- 🧰 **Corretor de Tela — Anti-Esticamento** (corretor 1.html) — 📥 recebe o projeto
+- 🧪 **Detector e Corretor de API** (detector-api.html) — 📥 recebe o projeto
+- 🔬 **Juntador de Projetos — Plus** (juntador-plus.html) — 📥 recebe o projeto
+- 🧰 **📂 Leitor Universal de Arquivos** (leitor-universal.html) — 📥 recebe o projeto
+- 🧰 **Oficina SK** (oficina-processo.html) — 📥 recebe o projeto
+- 🧰 **🔬 Dissecador de Código — Iara Suite v2.0** (diaaecador2.html) — 📥 recebe o projeto
+- 🧰 **Fatiador Universal de Código** (fatiador bom (2).html) — 📥 recebe o projeto
+- 🧰 **Iara - Mapeador de Dependências** (mapeador1 (2).html) — 📥 recebe o projeto
+- 🧰 **Iara - Mapeador de Dependências** (mapeador1.html) — 📥 recebe o projeto
+- 🧰 **Montador Modular Visual 1.0** (11cloude 46 (2).html) — 📥 recebe o projeto
+- 🧰 **Montador Modular Visual 1.0** (11cloude 46.html) — 📥 recebe o projeto
+- 🤖 **Chat Leve (econômico)** (Chat-Leve-22-12-E.html) — 📥 recebe o projeto
+- 🧰 **Cesta de Ideias** (Cesta-de-Ideias-22-12-A.html) — 📥 recebe o projeto
+- 🧰 **Montador SK** (Montador-SK (2).html) — 📥 recebe o projeto
+- 🧰 **Comparador de Versões** (Comparador-de-Versoes.html) — 📥 recebe o projeto
+- 🧰 **Sem Chiclete — tira o esticar sem travar** (sem-chiclete.html) — 📥 recebe o projeto
+- 🧰 **TSX para HTML** (tsx-para-html.html) — 📥 recebe o projeto
+- 🧰 **Fatiador Universal de Código** (fatiador bom.html) — 📥 recebe o projeto
+- 🧰 **Iara — Mapeador Visual** (mapeador2.html) — 📥 recebe o projeto
+- 📦 **🚀 APK Builder - Simples e Direto** (Montador  (1).html) — 📥 recebe o projeto
+- 📝 **Gerador de Texto** (Gerador-de-Texto-22-12-A.html) — 📥 recebe o projeto
+- 🔬 **Porteiro — Raio-X e Testador de APIs** (Testador-APIs (2) (5).html) — 📥 recebe o projeto

@@ -1,0 +1,17 @@
+{
+  "titulo": "2-limpo (1)",
+  "arquivo": "hub.html",
+  "itens": [
+    {
+      "path": "index.html",
+      "nome": "2 limpo",
+      "desc": "",
+      "on": true,
+      "icone": "icons/icon-192.png"
+    }
+  ],
+  "sub": "",
+  "logo": "",
+  "tema": "escuro",
+  "links": []
+}
